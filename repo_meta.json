@@ -1,0 +1,15 @@
+{
+  "about": "Real-time payment fraud scoring with zero-skew Redis ZSET feature store, calibrated XGBoost + LightGBM ensemble, SHAP reason codes, and PSI drift monitor.",
+  "topics": [
+    "fraud-detection",
+    "feature-store",
+    "redis",
+    "xgboost",
+    "lightgbm",
+    "shap",
+    "population-stability-index",
+    "fastapi",
+    "mlops",
+    "real-time-ml"
+  ]
+}

@@ -1,0 +1,232 @@
+[
+  {
+    "date": "2027-01-16",
+    "weekday": "Saturday",
+    "phase": "Month 2 \u00b7 Week 1 (RiskShield)",
+    "commit_message": "chore(riskshield): scaffold FastAPI backend config, Ruff & Bandit security policy",
+    "files": [
+      ".env.example",
+      "backend/pyproject.toml",
+      "backend/requirements.txt",
+      "backend/app/__init__.py",
+      "backend/app/core/__init__.py",
+      "backend/app/core/config.py",
+      "backend/app/core/security.py"
+    ]
+  },
+  {
+    "date": "2027-01-18",
+    "weekday": "Monday",
+    "phase": "Month 2 \u00b7 Week 1 (RiskShield)",
+    "commit_message": "feat(riskshield): implement zero-skew offline Parquet & Redis ZSET velocity engine",
+    "files": [
+      "backend/app/features/__init__.py",
+      "backend/app/features/engine.py"
+    ]
+  },
+  {
+    "date": "2027-01-19",
+    "weekday": "Tuesday",
+    "phase": "Month 2 \u00b7 Week 1 (RiskShield)",
+    "commit_message": "test(riskshield): prove bit-identical point-in-time parity & zero future leakage",
+    "files": [
+      "backend/tests/test_zero_leakage.py"
+    ]
+  },
+  {
+    "date": "2027-01-20",
+    "weekday": "Wednesday",
+    "phase": "Month 2 \u00b7 Week 1 (RiskShield)",
+    "commit_message": "feat(riskshield): add transaction audit SQLAlchemy models & persistence layer",
+    "files": [
+      "backend/app/db/__init__.py",
+      "backend/app/db/models.py"
+    ]
+  },
+  {
+    "date": "2027-01-21",
+    "weekday": "Thursday",
+    "phase": "Month 2 \u00b7 Week 1 (RiskShield)",
+    "commit_message": "feat(riskshield-ui): scaffold React TypeScript Risk Operations console",
+    "files": [
+      "frontend/package.json",
+      "frontend/tsconfig.json",
+      "frontend/vite.config.ts",
+      "frontend/index.html",
+      "frontend/src/index.css",
+      "frontend/src/main.tsx",
+      "frontend/src/types.ts",
+      "frontend/src/utils/demoFallback.ts",
+      "frontend/vercel.json"
+    ]
+  },
+  {
+    "date": "2027-01-23",
+    "weekday": "Saturday",
+    "phase": "Month 2 \u00b7 Week 2 (RiskShield)",
+    "commit_message": "feat(riskshield): build educational tuition gateway dataset generator (Parquet)",
+    "files": [
+      "backend/app/ml/__init__.py",
+      "backend/app/ml/dataset.py"
+    ]
+  },
+  {
+    "date": "2027-01-25",
+    "weekday": "Monday",
+    "phase": "Month 2 \u00b7 Week 2 (RiskShield)",
+    "commit_message": "feat(riskshield): train cost-sensitive XGBoost + LightGBM ensemble with Isotonic calibration",
+    "files": [
+      "backend/app/ml/train.py"
+    ]
+  },
+  {
+    "date": "2027-01-26",
+    "weekday": "Tuesday",
+    "phase": "Month 2 \u00b7 Week 2 (RiskShield)",
+    "commit_message": "feat(riskshield): export calibrated fraud ensemble artifacts & precision@recall thresholds",
+    "files": [
+      "backend/artifacts/xgb_model.json",
+      "backend/artifacts/lgb_model.txt",
+      "backend/artifacts/calibrator.json",
+      "backend/artifacts/model_meta.json"
+    ]
+  },
+  {
+    "date": "2027-01-27",
+    "weekday": "Wednesday",
+    "phase": "Month 2 \u00b7 Week 2 (RiskShield)",
+    "commit_message": "feat(riskshield): implement synchronous SHAP TreeExplainer risk driver service",
+    "files": [
+      "backend/app/services/__init__.py",
+      "backend/app/services/scorer.py"
+    ]
+  },
+  {
+    "date": "2027-01-28",
+    "weekday": "Thursday",
+    "phase": "Month 2 \u00b7 Week 2 (RiskShield)",
+    "commit_message": "feat(riskshield): expose real-time /api/v1/score and FastAPI middleware stack",
+    "files": [
+      "backend/app/api/__init__.py",
+      "backend/app/api/routes.py",
+      "backend/app/main.py"
+    ]
+  },
+  {
+    "date": "2027-01-29",
+    "weekday": "Friday",
+    "phase": "Month 2 \u00b7 Week 2 (RiskShield)",
+    "commit_message": "feat(riskshield-ui): build Transaction Risk Inspector with SHAP waterfall chart",
+    "files": [
+      "frontend/src/App.tsx"
+    ]
+  },
+  {
+    "date": "2027-01-30",
+    "weekday": "Saturday",
+    "phase": "Month 2 \u00b7 Week 3 (RiskShield)",
+    "commit_message": "feat(riskshield): export training quantile baseline histograms for PSI monitoring",
+    "files": [
+      "backend/artifacts/baseline_stats.json"
+    ]
+  },
+  {
+    "date": "2027-02-01",
+    "weekday": "Monday",
+    "phase": "Month 2 \u00b7 Week 3 (RiskShield)",
+    "commit_message": "feat(riskshield): implement Population Stability Index (PSI) & score drift worker",
+    "files": [
+      "backend/app/services/drift.py"
+    ]
+  },
+  {
+    "date": "2027-02-02",
+    "weekday": "Tuesday",
+    "phase": "Month 2 \u00b7 Week 3 (RiskShield)",
+    "commit_message": "test(riskshield): add automated PSI alert threshold & sub-45ms p95 SLO tests",
+    "files": [
+      "backend/tests/test_api_and_psi.py"
+    ]
+  },
+  {
+    "date": "2027-02-03",
+    "weekday": "Wednesday",
+    "phase": "Month 2 \u00b7 Week 3 (RiskShield)",
+    "commit_message": "feat(riskshield-ui): polish live payment velocity simulator & override controls",
+    "files": [
+      "frontend/src/App.tsx"
+    ]
+  },
+  {
+    "date": "2027-02-04",
+    "weekday": "Thursday",
+    "phase": "Month 2 \u00b7 Week 3 (RiskShield)",
+    "commit_message": "ops(riskshield): configure Nginx API gateway & security headers",
+    "files": [
+      "frontend/nginx.conf"
+    ]
+  },
+  {
+    "date": "2027-02-05",
+    "weekday": "Friday",
+    "phase": "Month 2 \u00b7 Week 3 (RiskShield)",
+    "commit_message": "chore(riskshield): refine FastAPI rate-limit & audit queue filtering",
+    "files": [
+      "backend/app/api/routes.py"
+    ]
+  },
+  {
+    "date": "2027-02-06",
+    "weekday": "Saturday",
+    "phase": "Month 2 \u00b7 Week 4 (RiskShield)",
+    "commit_message": "build(riskshield): add non-root FastAPI + LightGBM backend Dockerfile",
+    "files": [
+      "backend/Dockerfile"
+    ]
+  },
+  {
+    "date": "2027-02-08",
+    "weekday": "Monday",
+    "phase": "Month 2 \u00b7 Week 4 (RiskShield)",
+    "commit_message": "build(riskshield): add production Nginx frontend container image",
+    "files": [
+      "frontend/Dockerfile"
+    ]
+  },
+  {
+    "date": "2027-02-09",
+    "weekday": "Tuesday",
+    "phase": "Month 2 \u00b7 Week 4 (RiskShield)",
+    "commit_message": "ops(riskshield): orchestrate Redis 7.4 + FastAPI + React via Docker Compose",
+    "files": [
+      "docker-compose.yml"
+    ]
+  },
+  {
+    "date": "2027-02-10",
+    "weekday": "Wednesday",
+    "phase": "Month 2 \u00b7 Week 4 (RiskShield)",
+    "commit_message": "docs(riskshield): finalize RiskShield architecture, SLO & PSI runbook",
+    "files": [
+      "README.md"
+    ]
+  },
+  {
+    "date": "2027-02-11",
+    "weekday": "Thursday",
+    "phase": "Month 2 \u00b7 Week 4 (RiskShield)",
+    "commit_message": "perf(riskshield): verify SHAP pre-warming and feature store benchmark stability",
+    "files": [
+      "backend/app/services/scorer.py"
+    ]
+  },
+  {
+    "date": "2027-03-10",
+    "weekday": "Wednesday",
+    "phase": "Month 3 \u00b7 Week 4 (Capstone Complete)",
+    "commit_message": "docs(capstone): finalize all 3 Shalasync ML Systems & Inference Capstones",
+    "files": [
+      "SECURITY.md"
+    ]
+  }
+]

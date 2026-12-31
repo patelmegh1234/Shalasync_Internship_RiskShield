@@ -1,0 +1,40 @@
+{
+  "feature_names": [
+    "amount_usd",
+    "log_amount",
+    "tx_count_5m",
+    "tx_sum_5m",
+    "tx_count_15m",
+    "tx_sum_15m",
+    "tx_count_1h",
+    "tx_sum_1h",
+    "tx_count_24h",
+    "tx_sum_24h",
+    "distinct_devices_1h",
+    "distinct_ips_24h",
+    "sec_since_last_tx",
+    "amount_to_1h_mean_ratio",
+    "is_new_device_24h",
+    "is_cross_border"
+  ],
+  "dataset": {
+    "total_rows": 15400,
+    "fraud_rate": 0.0195,
+    "train_rows": 9240,
+    "cal_rows": 3080,
+    "test_rows": 3080
+  },
+  "thresholds": {
+    "step_up_otp": 0.2167,
+    "block": 0.35
+  },
+  "test_metrics": {
+    "pr_auc": 0.9978,
+    "roc_auc": 1.0,
+    "brier_raw": 0.0009,
+    "brier_calibrated": 0.0007,
+    "precision_at_block": 0.9394,
+    "recall_at_block": 0.9841
+  },
+  "training_seconds": 6.14
+}
